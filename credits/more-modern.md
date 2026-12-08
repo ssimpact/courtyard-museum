@@ -1,0 +1,52 @@
+# 현대 미술실 추가 작품
+
+소장기관의 분류에 따라 작품의 나라와 문화권을 표기했다. 작품명은 한국어로 옮겼고, 긴 풍경사진 제목은 화면에 맞춰 줄였다. 각 작품 화면에서 원제를 확인할 수 있다.
+
+## 클리블랜드 미술관
+
+미술관 작품별 Open Access API의 `share_license_status`가 `CC0`인 작품을 수록했다. 선택한 22점은 소장처 작가 기록상 1955년까지 사망한 작가들의 작품이다. 전시 이미지는 소장처의 인쇄용 이미지에서 비율을 유지해 제작했다. 소장처는 CC0를 표시한 퍼블릭 도메인 작품 이미지의 상업적 사용과 수정을 허용한다. [공식 정책](https://www.clevelandart.org/open-access)
+
+| 작품 | 작가 | 제작 연도 | 소장 기록 · 개별 권리 확인 | 원본 |
+|---|---|---|---|---|
+| 코란 학교의 실내 | 시 아주아우 마므리 | 1900년대 | [소장 기록](https://www.clevelandart.org/art/1923.223) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/104996) | [TIFF](https://openaccess-cdn.clevelandart.org/1923.223/1923.223_full.tif) |
+| 폭풍이 지나간 바다의 이른 아침 | 윈슬로 호머 | 1900–1903년 | [소장 기록](https://www.clevelandart.org/art/1924.195) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/106088) | [TIFF](https://openaccess-cdn.clevelandart.org/1924.195/1924.195_full.tif) |
+| 이탈리아의 밤, 카프리 | 윌리엄 조지프 이스트먼 | 1924년 | [소장 기록](https://www.clevelandart.org/art/1924.682) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/106641) | [TIFF](https://openaccess-cdn.clevelandart.org/1924.682/1924.682_full.tif) |
+| 시장 | 앙토 카르트 | 1924년 | [소장 기록](https://www.clevelandart.org/art/1925.631) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/108009) | [TIFF](https://openaccess-cdn.clevelandart.org/1925.631/1925.631_full.tif) |
+| 숲속 | 에밀 칼센 | 1910년경 | [소장 기록](https://www.clevelandart.org/art/1926.488) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/108809) | [TIFF](https://openaccess-cdn.clevelandart.org/1926.488/1926.488_full.tif) |
+| 지혜와 운명 | 헨리 켈러 | 1912년 | [소장 기록](https://www.clevelandart.org/art/1928.580) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/109973) | [TIFF](https://openaccess-cdn.clevelandart.org/1928.580/1928.580_full.tif) |
+| 편지 | 카를 호퍼 | 1934년 | [소장 기록](https://www.clevelandart.org/art/1939.750) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/118792) | [TIFF](https://openaccess-cdn.clevelandart.org/1939.750/1939.750_full.tif) |
+| 지하 식당 | 존 슬론 | 1901년 | [소장 기록](https://www.clevelandart.org/art/1946.164) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/124679) | [TIFF](https://openaccess-cdn.clevelandart.org/1946.164/1946.164_full.tif) |
+| 생트빅투아르산 | 폴 세잔 | 1904년경 | [소장 기록](https://www.clevelandart.org/art/1958.21) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/135185) | [TIFF](https://openaccess-cdn.clevelandart.org/1958.21/1958.21_full.tif) |
+| 국화 | 피트 몬드리안 | 1906–1942년 | [소장 기록](https://www.clevelandart.org/art/1958.38) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/135371) | [TIFF](https://openaccess-cdn.clevelandart.org/1958.38/1958.38_full.tif) |
+| 킬의 흰 안개 | 그레이스 V. 켈리 | 1929년 | [소장 기록](https://www.clevelandart.org/art/1929.1975) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/148202) | [TIFF](https://openaccess-cdn.clevelandart.org/1929.1975/1929.1975_full.tif) |
+| 모자와 외투를 입은 자화상 | 로비스 코린트 | 1915년 | [소장 기록](https://www.clevelandart.org/art/1979.14) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/149565) | [TIFF](https://openaccess-cdn.clevelandart.org/1979.14/1979.14_full.tif) |
+| 앙드레 베나크 | 에두아르 뷔야르 | 1936년 | [소장 기록](https://www.clevelandart.org/art/1981.63) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/150507) | [TIFF](https://openaccess-cdn.clevelandart.org/1981.63/1981.63_full.tif) |
+| 실비아 고스 | 해럴드 길먼 | 1913년경 | [소장 기록](https://www.clevelandart.org/art/1982.125) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/150694) | [TIFF](https://openaccess-cdn.clevelandart.org/1982.125/1982.125_full.tif) |
+| 노부인 | 하임 수틴 | 1923–1924년경 | [소장 기록](https://www.clevelandart.org/art/1988.94) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/154286) | [TIFF](https://openaccess-cdn.clevelandart.org/1988.94/1988.94_full.tif) |
+| 리딩외의 저녁 | 에우셴 얀손 | 1900년 | [소장 기록](https://www.clevelandart.org/art/2005.4) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/164314) | [TIFF](https://openaccess-cdn.clevelandart.org/2005.4/2005.4_full.tif) |
+| 지조르의 가을 운하 | 앙리 르 시다네르 | 1913년 | [소장 기록](https://www.clevelandart.org/art/2011.73) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/169767) | [TIFF](https://openaccess-cdn.clevelandart.org/2011.73/2011.73_full.tif) |
+| 용광로 | 칼 게르트너 | 1924년 | [소장 기록](https://www.clevelandart.org/art/2013.66) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/171153) | [TIFF](https://openaccess-cdn.clevelandart.org/2013.66/2013.66_full.tif) |
+| 허드슨강에서의 휴일 | 조지 럭스 | 1912년경 | [소장 기록](https://www.clevelandart.org/art/1933.2291) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/172828) | [TIFF](https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_full.tif) |
+| 정물 | 마리아 블란차르 | 1916년경 | [소장 기록](https://www.clevelandart.org/art/2026.37) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/715339) | [TIFF](https://openaccess-cdn.clevelandart.org/2026.37/2026.37_full.tif) |
+| 옥수수밭 | 펠릭스 발로통 | 1900년 | [소장 기록](https://www.clevelandart.org/art/2020.115) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/83462) | [TIFF](https://openaccess-cdn.clevelandart.org/2020.115/2020.115_full.tif) |
+| 해변에서, 3번 | 모리스 프렌더개스트 | 1915–1918년경 | [소장 기록](https://www.clevelandart.org/art/1926.1653) · [개별 CC0 기록](https://openaccess-api.clevelandart.org/api/artworks/93234) | [TIFF](https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_full.tif) |
+
+## 캐럴 M. 하이스미스
+
+미국 의회도서관은 작가가 자신의 사진을 퍼블릭 도메인에 두기로 명시했다고 기록한다. 이 전시에는 캐럴 M. 하이스미스 아카이브에 속하고 촬영자·촬영 연도·자료 번호가 확인되는 풍경사진을 수록했다. 원본 TIFF와 의회도서관 IIIF에서 제공하는 이미지를 사용했다. 작품별 크레딧을 전시 정보에 표시한다. [작가별 권리 기록](https://wwws.loc.gov/rr/print/res/482_high.html) · [아카이브 기록](https://www.loc.gov/pictures/item/00650024/)
+
+- 산후안 카운티의 가을 사시나무 (2015년). Photograph by Carol M. Highsmith. Gates Frontiers Fund Colorado Collection within the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division. LC-DIG-highsm-34561 [소장 기록](https://lccn.loc.gov/2017685044) · [프린트·사진부 기록](https://www.loc.gov/item/2017685044/) · [MARC 원자료](https://lccn.loc.gov/2017685044/marcxml) · [원본 TIFF](https://tile.loc.gov/storage-services/master/pnp/highsm/34500/34561u.tif)
+- 페어플레이 근교의 너른 평원 (2015년). Photograph by Carol M. Highsmith. Gates Frontiers Fund Colorado Collection within the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division. LC-DIG-highsm-34978 [소장 기록](https://lccn.loc.gov/2017685461) · [프린트·사진부 기록](https://www.loc.gov/item/2017685461/) · [MARC 원자료](https://lccn.loc.gov/2017685461/marcxml) · [원본 TIFF](https://tile.loc.gov/storage-services/master/pnp/highsm/34900/34978u.tif)
+- 가을의 트라우트 호수 (2015년). Photograph by Carol M. Highsmith. Gates Frontiers Fund Colorado Collection within the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division. LC-DIG-highsm-35102 [소장 기록](https://lccn.loc.gov/2017685585) · [프린트·사진부 기록](https://www.loc.gov/item/2017685585/) · [MARC 원자료](https://lccn.loc.gov/2017685585/marcxml) · [원본 TIFF](https://tile.loc.gov/storage-services/master/pnp/highsm/35100/35102u.tif)
+- 초원 너머 그랜드티턴의 봉우리 (2015년). Photograph by Carol M. Highsmith. Gates Frontiers Fund Wyoming Collection within the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division. LC-DIG-highsm-35462 [소장 기록](https://lccn.loc.gov/2017685945) · [프린트·사진부 기록](https://www.loc.gov/item/2017685945/) · [MARC 원자료](https://lccn.loc.gov/2017685945/marcxml) · [원본 TIFF](https://tile.loc.gov/storage-services/master/pnp/highsm/35400/35462u.tif)
+- 겨울 옐로스톤의 로어 폭포 (2016년). Photograph by Carol M. Highsmith. Gates Frontiers Fund Wyoming Collection within the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division. LC-DIG-highsm-36521 [소장 기록](https://lccn.loc.gov/2017687004) · [프린트·사진부 기록](https://www.loc.gov/item/2017687004/) · [MARC 원자료](https://lccn.loc.gov/2017687004/marcxml) · [원본 TIFF](https://tile.loc.gov/storage-services/master/pnp/highsm/36500/36521u.tif)
+- 오리건 바위 해안에 걸린 안개 (2018년). Photograph by Carol M. Highsmith. Photographs in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division. LC-DIG-highsm-50564 [소장 기록](https://lccn.loc.gov/2018698766) · [프린트·사진부 기록](https://www.loc.gov/item/2018698766/) · [MARC 원자료](https://lccn.loc.gov/2018698766/marcxml) · [원본 TIFF](https://tile.loc.gov/storage-services/master/pnp/highsm/50500/50564u.tif)
+- 화이트샌즈의 모래 물결 (2021년). Photograph by Carol M. Highsmith. Photographs in Carol M. Highsmith's America Project in the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division. LC-DIG-highsm-66671 [소장 기록](https://lccn.loc.gov/2021755496) · [프린트·사진부 기록](https://www.loc.gov/item/2021755496/) · [MARC 원자료](https://lccn.loc.gov/2021755496/marcxml) · [원본 TIFF](https://tile.loc.gov/storage-services/master/pnp/highsm/66600/66671u.tif)
+
+## 폰스 헤인스브루크
+
+각 파일의 출처는 작가 본인의 공개 기록이다. 위키미디어 공용 파일에서 원작·촬영의 출처가 본인 작업이며 공개인이 작가 계정이고, 적용 조건이 CC0 1.0임을 확인했다. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+- 저녁이 내리다 (2009년). [작가의 파일·권리 기록](https://commons.wikimedia.org/wiki/File:%27Evening_falls%27_-_a_small_watercolor_sketch_on_paper_which_I_painted_in_plein_air_2009_in_Drenthe%2C_The_Netherlands_-_Dutch_artist_Fons_Heijnsbroek.tif) · [원본](https://upload.wikimedia.org/wikipedia/commons/d/d1/%27Evening_falls%27_-_a_small_watercolor_sketch_on_paper_which_I_painted_in_plein_air_2009_in_Drenthe%2C_The_Netherlands_-_Dutch_artist_Fons_Heijnsbroek.tif)
+- 크완 (2004년). [작가의 파일·권리 기록](https://commons.wikimedia.org/wiki/File:%27Kwoan%27_-_abstract_gouache_painting_on_paper_with_brush_strokes_and_paint_texture%2C_created_by_Dutch_artist_Fons_Heijnsbroek_in_2004.png) · [원본](https://upload.wikimedia.org/wikipedia/commons/2/28/%27Kwoan%27_-_abstract_gouache_painting_on_paper_with_brush_strokes_and_paint_texture%2C_created_by_Dutch_artist_Fons_Heijnsbroek_in_2004.png)
+- 무제 6.008 (1995년). [작가의 파일·권리 기록](https://commons.wikimedia.org/wiki/File:%27no_title%2C_nr._6.008%27_-_an_acrylic%2C_abstract_painting_on_paper%2C_painted_in_1995_by_Dutch_artist_Fons_Heijnsbroek.tif) · [원본](https://upload.wikimedia.org/wikipedia/commons/b/b7/%27no_title%2C_nr._6.008%27_-_an_acrylic%2C_abstract_painting_on_paper%2C_painted_in_1995_by_Dutch_artist_Fons_Heijnsbroek.tif)

@@ -1,0 +1,87 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta name="description" content="산사에서 영감을 받은 작은 미술관. 조각 앞마당, 서양 고전 미술실, 동양 고전 정원과 2층 현대 미술실을 천천히 걸어보세요.">
+  <title>앞마당 미술관</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='6' fill='%23223e32'/%3E%3Cpath d='M8 30V17a12 12 0 0 1 24 0v13H8zm6 0V17a6 6 0 0 1 12 0v13' fill='none' stroke='%23f4f1e8' stroke-width='2'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-MxxaalnS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B0f0qHrj.css">
+</head>
+<body>
+  <div class="museum">
+    <header class="masthead">
+      <button id="home" class="wordmark" aria-label="앞마당 미술관 입구로"><span class="seal" data-icon="seal"></span><span>앞마당 미술관</span></button>
+      <div class="header-tools">
+        <button class="catalog-trigger" id="catalog" aria-label="작품 목록 열기"><span data-icon="collection"></span><span>작품 목록</span></button>
+        
+        <button class="listen" id="audio-toggle" aria-label="음악 듣기" aria-pressed="false"><span data-icon="music"></span><span id="audio-label">음악 듣기</span></button>
+        <button class="help" id="help" title="관람 안내와 출처" aria-label="관람 안내와 출처"><span data-icon="book"></span><span class="wide-label">관람 안내</span></button>
+      </div>
+    </header>
+    <main id="stage" aria-label="미술관 관람">
+      <div id="world"></div>
+      <div id="loading" role="status"><span class="spinner"></span><span id="load-label">전시 공간을 여는 중</span></div>
+      <div class="scene-tools" aria-label="시점과 감상 방식">
+        <button id="mouse-look" type="button" aria-pressed="false" aria-describedby="mouse-look-guide" title="마우스를 움직여 상하좌우 둘러보기" disabled><span data-icon="mouse"></span>마우스 시점</button>
+        <button id="zoom-in" aria-label="가까이 보기" title="가까이 보기"><span data-icon="plus"></span></button>
+        <button id="zoom-out" aria-label="멀리 보기" title="멀리 보기"><span data-icon="minus"></span></button>
+        <button id="fullscreen" class="quiet-entry" aria-label="전체화면 감상"><span data-icon="full"></span>전체화면 감상</button>
+      </div>
+      <div class="look-reticle" aria-hidden="true"></div>
+      <p class="look-guide" id="mouse-look-guide">
+        <span><kbd>WASD</kbd> 걷기</span>
+        <span>작품에 점을 맞춰 클릭</span>
+        <span><kbd>Esc</kbd> 시점 해제</span>
+      </p>
+      <div class="visit-controls">
+        <button type="button" class="docent-trigger" id="docent-toggle" aria-haspopup="dialog" aria-controls="docent-dialog"><span data-icon="headphones"></span>도슨트와 걷기</button>
+        <div class="walk-controls" role="group" aria-label="캐릭터 이동">
+          <button data-move="up" aria-label="앞으로 걷기" title="앞으로 걷기"><span data-icon="chevron-up"></span></button>
+          <button data-move="left" aria-label="왼쪽으로 걷기" title="왼쪽으로 걷기"><span data-icon="chevron-left"></span></button>
+          <button data-move="down" aria-label="뒤로 걷기" title="뒤로 걷기"><span data-icon="chevron-down"></span></button>
+          <button data-move="right" aria-label="오른쪽으로 걷기" title="오른쪽으로 걷기"><span data-icon="chevron-right"></span></button>
+        </div>
+      </div>
+      <div id="quiet-art" hidden>
+        <img alt="" id="quiet-image" aria-describedby="quiet-caption">
+        <div id="quiet-caption"><strong id="quiet-title"></strong><span id="quiet-byline"></span></div>
+      </div>
+      <div id="quiet-tools" hidden>
+        <button id="quiet-music" aria-label="음악 듣기" aria-pressed="false"><span data-icon="music"></span></button>
+        <button id="quiet-exit"><span data-icon="exit-full"></span>감상 마치기</button>
+      </div>
+      <div id="notice" role="status" aria-live="polite"></div>
+    </main>
+    <section class="work-label" aria-labelledby="work-title">
+      <div class="caption">
+        <p id="location" class="location"></p>
+        <h1 id="work-title"></h1>
+        <p id="artist"></p>
+      </div>
+      <div class="caption-actions">
+        <button id="primary" class="primary"></button>
+        <button id="info" class="info" aria-label="이 공간의 작품 목록"><span data-icon="collection"></span></button>
+      </div>
+      <div class="work-stepper" id="work-stepper" role="group" aria-label="전시실 작품 이동">
+        <button id="prev-work" aria-label="이 전시실의 이전 작품"><span data-icon="chevron-left"></span></button>
+        <span id="work-position"></span>
+        <button id="next-work" aria-label="이 전시실의 다음 작품"><span data-icon="chevron-right"></span></button>
+      </div>
+    </section>
+    <footer class="navigation">
+      <nav aria-label="전시 공간">
+        <button data-place="court" aria-pressed="true"><span data-icon="arch"></span><span>앞마당<small>조각</small></span></button>
+        <button data-place="salon" aria-pressed="false"><span data-icon="painting"></span><span>실내<small>서양 고전</small></span></button>
+        <button data-place="garden" aria-pressed="false"><span data-icon="leaf"></span><span>정원<small>동양 고전</small></span></button>
+        <button data-place="modern" aria-pressed="false"><span data-icon="stairs"></span><span>2층<small>현대 미술</small></span></button>
+      </nav>
+      <p class="walk-tip"><span data-icon="pointer"></span><span id="walk-tip-text">WASD·방향키로 걷기</span></p>
+    </footer>
+  </div>
+  
+  <noscript>미술관을 관람하려면 브라우저에서 JavaScript를 켜 주세요.</noscript>
+</body>
+</html>
