@@ -7,8 +7,8 @@
   <meta name="description" content="산사에서 영감을 받은 작은 미술관. 조각 앞마당, 서양 고전 미술실, 동양 고전 정원과 2층 현대 미술실을 천천히 걸어보세요.">
   <title>앞마당 미술관</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='6' fill='%23223e32'/%3E%3Cpath d='M8 30V17a12 12 0 0 1 24 0v13H8zm6 0V17a6 6 0 0 1 12 0v13' fill='none' stroke='%23f4f1e8' stroke-width='2'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-MxxaalnS.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B0f0qHrj.css">
+  <script type="module" crossorigin src="./assets/index-CJJoL17P.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BqNYo3UZ.css">
 </head>
 <body>
   <div class="museum">
@@ -16,7 +16,7 @@
       <button id="home" class="wordmark" aria-label="앞마당 미술관 입구로"><span class="seal" data-icon="seal"></span><span>앞마당 미술관</span></button>
       <div class="header-tools">
         <button class="catalog-trigger" id="catalog" aria-label="작품 목록 열기"><span data-icon="collection"></span><span>작품 목록</span></button>
-        
+        <button class="feedback-open" type="button" data-feedback-open aria-haspopup="dialog">의견함</button>
         <button class="listen" id="audio-toggle" aria-label="음악 듣기" aria-pressed="false"><span data-icon="music"></span><span id="audio-label">음악 듣기</span></button>
         <button class="help" id="help" title="관람 안내와 출처" aria-label="관람 안내와 출처"><span data-icon="book"></span><span class="wide-label">관람 안내</span></button>
       </div>
@@ -81,7 +81,16 @@
       <p class="walk-tip"><span data-icon="pointer"></span><span id="walk-tip-text">WASD·방향키로 걷기</span></p>
     </footer>
   </div>
-  
+  <dialog id="feedback-dialog" class="feedback-dialog" aria-labelledby="feedback-title">
+    <header class="feedback-head">
+      <h2 id="feedback-title" tabindex="-1">의견함</h2>
+      <button type="button" class="feedback-close" data-feedback-close aria-label="의견함 닫기">닫기 <span aria-hidden="true">×</span></button>
+    </header>
+    <div class="feedback-hosted">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSf5NC_OiBnIktunPvD0nIOKVnWLjoyfr0X0RtXTtk2c5vbflw/viewform" target="_blank" rel="noopener noreferrer">새 창에서 의견 남기기</a>
+          <iframe title="앞마당 미술관 관람 의견 작성" referrerpolicy="no-referrer"></iframe>
+        </div>
+  </dialog>
   <noscript>미술관을 관람하려면 브라우저에서 JavaScript를 켜 주세요.</noscript>
 </body>
 </html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>운영실 · 앞마당 미술관</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #252b26; background: #fbfaf6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 3rem, 34rem); margin: clamp(4rem, 14vh, 10rem) auto; }
+    header { padding-bottom: 1rem; border-bottom: 1px solid #a5aaa0; }
+    header a { color: #36443b; text-underline-offset: .3em; }
+    h1 { margin: 2.5rem 0 1rem; font: 500 clamp(2rem, 6vw, 3rem)/1.15 Georgia, "Batang", serif; }
+    p { max-width: 28rem; line-height: 1.75; word-break: keep-all; }
+    nav { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .open { display: inline-flex; align-items: center; min-height: 48px; padding: .65rem 1.3rem;
+      box-sizing: border-box; background: #31483e; color: white; border-radius: 3px; border: 1px solid #31483e; font-weight: 650; text-decoration: none; }
+    .open:hover { background: #23392e; }
+    .inbox { background: transparent; color: #31483e; }
+    .inbox:hover { background: #e8eee7; }
+    a:focus-visible { outline: 3px solid #916317; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><a href="../">앞마당 미술관</a></header>
+    <h1>GitHub 관람판 운영실</h1>
+    <p>미술관을 운영하는 Google 계정으로 로그인하면 기록을 열 수 있습니다.</p>
+    <nav aria-label="운영 기록">
+      <a class="open" href="https://docs.google.com/spreadsheets/d/1kjimn9isq1ObLhq2VkRHatn8Pb95ixUNvj9CrJM-uBs/edit#gid=0" rel="noreferrer">방문 현황 보기</a>
+      <a class="open inbox" href="https://docs.google.com/spreadsheets/d/1kjimn9isq1ObLhq2VkRHatn8Pb95ixUNvj9CrJM-uBs/edit#gid=1463062108" rel="noreferrer">관람객 의견 읽기</a>
+    </nav>
+  </main>
+</body>
+</html>
